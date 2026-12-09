@@ -244,10 +244,10 @@
 
 ## Desafios e Aprendizados
 
-<p align="justify">O meu maior desafio ao longo da construção deste trabalho foi a publicação do artigo, pois nunca havia utilizado o GitHub e não tinha familiaridade com a plataforma e suas funcionalidades.</p>
+<p align="justify">O meu maior desafio ao longo da construção deste trabalho foi a publicação do artigo em si, pois nunca havia utilizado o GitHub e não tinha familiaridade com a plataforma e suas funcionalidades.</p>
 
 <p align="justify">Por esse motivo, tive bastante dificuldade em compreender as etapas necessárias para realizar a publicação. Foi um processo que exigiu aprendizado de novos conceitos.</p>
 
 <p align="justify">Apesar das dificuldades encontradas, considero que essa experiência foi importante para o meu desenvolvimento, pois me permitiu sair da minha zona de conforto, ampliar meus conhecimentos técnicos e ter contato com uma ferramenta que poderá contribuir tanto para a minha trajetória acadêmica quanto profissional.</p>
 
-<p align="justify">Analisando toda a minha trajetória ao longo da disciplina de Data Visualization, finalizo esta matéria muito feliz e tendo a certeza que aproveitarei muitos conceitos em meu dia a dia.</p>
+<p align="justify">Ao refletir sobre toda a minha trajetória ao longo da disciplina de Data Visualization, finalizo esta etapa muito feliz e satisfeita com os conhecimentos adquiridos e com a minha evolução. Tenho a certeza de que muitos dos conceitos abordados serão aplicados no meu dia a dia profissional, contribuindo para a construção de visualizações mais claras, estratégicas e eficientes, que facilitem a interpretação dos dados e apoiem a tomada de decisão. Encerro esta disciplina com a sensação de que, além de ampliar meus conhecimentos técnicos, desenvolvi um olhar mais crítico sobre a forma de apresentar e comunicar informações por meio dos dados.</p>
