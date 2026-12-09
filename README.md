@@ -244,8 +244,8 @@
 
 ## Desafios e Aprendizados
 
-O meu maior desafio ao longo da construção deste trabalho foi a **publicação do artigo**, pois nunca havia utilizado o GitHub e não tinha familiaridade com a plataforma e suas funcionalidades.
+O meu maior desafio ao longo da construção deste trabalho foi a publicação do artigo, pois nunca havia utilizado o GitHub e não tinha familiaridade com a plataforma e suas funcionalidades.
 
 Por esse motivo, tive bastante dificuldade em compreender as etapas necessárias para realizar a publicação. Foi um processo que exigiu dedicação, pesquisa e aprendizado de novos conceitos.
 
-Apesar das dificuldades encontradas, considero que essa experiência foi importante para o meu desenvolvimento, pois me permitiu sair da minha zona de conforto, ampliar meus conhecimentos técnicos e ter contato com uma ferramenta que poderá contribuir tanto para a minha **trajetória acadêmica quanto profissional**.
+Apesar das dificuldades encontradas, considero que essa experiência foi importante para o meu desenvolvimento, pois me permitiu sair da minha zona de conforto, ampliar meus conhecimentos técnicos e ter contato com uma ferramenta que poderá contribuir tanto para a minha trajetória acadêmica quanto profissional.
