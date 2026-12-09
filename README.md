@@ -246,6 +246,8 @@
 
 <p align="justify">O meu maior desafio ao longo da construção deste trabalho foi a publicação do artigo, pois nunca havia utilizado o GitHub e não tinha familiaridade com a plataforma e suas funcionalidades.</p>
 
-<p align="justify">Por esse motivo, tive bastante dificuldade em compreender as etapas necessárias para realizar a publicação. Foi um processo que exigiu dedicação, pesquisa e aprendizado de novos conceitos.</p>
+<p align="justify">Por esse motivo, tive bastante dificuldade em compreender as etapas necessárias para realizar a publicação. Foi um processo que exigiu aprendizado de novos conceitos.</p>
 
 <p align="justify">Apesar das dificuldades encontradas, considero que essa experiência foi importante para o meu desenvolvimento, pois me permitiu sair da minha zona de conforto, ampliar meus conhecimentos técnicos e ter contato com uma ferramenta que poderá contribuir tanto para a minha trajetória acadêmica quanto profissional.</p>
+
+<p align="justify">Analisando toda a minha trajetória ao longo da disciplina de Data Visualization, finalizo esta matéria muito feliz e tendo a certeza que aproveitarei muitos conceitos em meu dia a dia.</p>
